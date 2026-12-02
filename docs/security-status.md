@@ -103,4 +103,4 @@ Three defects that were live and are not obvious from the current code:
 ## Reporting
 
 Vulnerabilities via
-[GitHub private reporting](https://github.com/NickAiNYC/payphone/security/advisories/new).
+[GitHub private reporting](https://github.com/NickAltstein/payphone/security/advisories/new).

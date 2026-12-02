@@ -8,7 +8,7 @@ We welcome contributions to the payphone ecosystem! Follow this guide to configu
 
 1. Clone the repository:
    ```bash
-   git clone git@github.com:NickAiNYC/payphone.git
+   git clone git@github.com:NickAltstein/payphone.git
    cd payphone
    ```
 2. Initialize and configure local settings:
@@ -58,4 +58,4 @@ We require all checks to pass locally prior to submittal:
    * `fix: ...` for bug corrections.
    * `docs: ...` for documentation updates.
 3. Verify that your tests pass.
-4. Open a Pull Request targeting the `main` branch on `NickAiNYC/payphone`.
+4. Open a Pull Request targeting the `main` branch on `NickAltstein/payphone`.
